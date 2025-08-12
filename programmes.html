@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programmes</title>
+  <link rel="stylesheet" href="programmes.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo-container">
+        <img src="simplon logo.png" alt="Logo Simplon" class="logo" />
+        <span class="brand-name">SimplonCode</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="programmes.html">Programmes</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ 
+  <section id="programmes-section">
+      <h1>Nos Programmes de Formation</h1>
+      <div id="programmes-list" class="programmes-container">
+      </div>
+    </section>
+</main>
+    <section id="add-programme">
+      <h2>Ajouter un Programme</h2>
+      <form id="programme-form">
+        <input type="text" id="titre" placeholder="Titre" required />
+        <textarea id="description" placeholder="Description" required></textarea>
+        <input type="text" id="duree" placeholder="Durée (ex: 12 semaines)" required />
+        <input type="text" id="competences" placeholder="Compétences (séparées par des virgules)" required />
+        <button type="submit" class="btn">Ajouter</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 SimplonCode. Tous droits réservés.</p>
+  </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="projet.js"></script>
+</body>
+</html>

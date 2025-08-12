@@ -1,0 +1,218 @@
+/* ----- Palette modernisée ----- */
+:root {
+  --rouge: #ce0033;
+  --rouge-hover: #9c0229;
+  --bleu: #0055aa;
+  --fond-clair: #f5f7fa;
+  --texte-principal: #222;
+  --blanc: #ffffff;
+  --ombre-douce: rgba(0, 0, 0, 0.08);
+}
+
+/* ----- Reset de base ----- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--fond-clair);
+  color: var(--texte-principal);
+  margin: 0;
+  padding: 0;
+}
+
+/* ----- Navbar ----- */
+.navbar {
+  background-color: #001f3f;
+  color: var(--blanc);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 40px;
+  height: auto;
+  margin: 0;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--blanc);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: var(--blanc);
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #f0f0f0;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+}
+
+/* ----- Titre principal ----- */
+h1 {
+  color: var(--rouge);
+  text-align: center;
+  font-size: 2.5rem;
+  margin-top: 2rem;
+}
+
+/* ----- Programme Cards ----- */
+.programmes-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.programme-card {
+  background: var(--blanc);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 25px var(--ombre-douce);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 6px solid var(--rouge);
+}
+
+.programme-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.programme-card h3 {
+  margin-top: 0;
+  color: var(--bleu);
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.programme-card p {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+/* ----- Tags ----- */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.tag {
+  background-color: var(--rouge);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.85em;
+  transition: background-color 0.3s ease;
+}
+
+.tag:hover {
+  background-color: var(--rouge-hover);
+}
+
+/* ----- Formulaire d'ajout ----- */
+#add-programme {
+  background-color: var(--blanc);
+  border-radius: 16px;
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 2rem;
+  box-shadow: 0 8px 20px var(--ombre-douce);
+}
+
+#add-programme h2 {
+  text-align: center;
+  color: var(--rouge);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+#programme-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#programme-form input[type="text"],
+#programme-form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #fafafa;
+  transition: border 0.3s ease;
+}
+
+#programme-form input:focus,
+#programme-form textarea:focus {
+  outline: none;
+  border-color: var(--rouge);
+  background-color: #fff;
+}
+
+#programme-form button {
+  background: var(--rouge);
+  border: none;
+  color: white;
+  padding: 14px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(206, 0, 51, 0.3);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#programme-form button:hover {
+  background: var(--rouge-hover);
+  transform: translateY(-2px);
+}
+
+/* ----- Responsive Grid ----- */
+@media (min-width: 768px) {
+  .programmes-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .programmes-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ----- Footer ----- */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 0.95rem;
+  margin-top: 60px;
+}
+

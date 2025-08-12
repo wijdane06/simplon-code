@@ -1,0 +1,252 @@
+/* ----- Palette modernisée ----- */
+:root {
+  --rouge: #b3002d;
+  --bleu-marine: #00213f;
+  --bleu-soft: #e6f0ff;
+  --noir: #111;
+  --blanc: #fff;
+  --gris-clair: #f9f9f9;
+  --gris-foncé: #444;
+  --verre: rgba(255, 255, 255, 0.6);
+  --verre-bordure: rgba(255, 255, 255, 0.3);
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* ----- Reset ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, var(--gris-clair), var(--blanc));
+  color: var(--gris-foncé);
+  line-height: 1.7;
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+/* ----- Titres ----- */
+h1, h2 {
+  color: var(--rouge);
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1.2rem;
+}
+
+h1 {
+  font-size: 2.7rem;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-top: 4rem;
+}
+
+/* ----- Navbar (laisse intacte) ----- */
+.navbar {
+  background-color: var(--bleu-marine);
+  color: var(--blanc);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 40px;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--blanc);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: var(--blanc);
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffdede;
+  padding: 0.3rem 0.5rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+}
+
+/* ----- Main layout ----- */
+main {
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ----- Section Présentation ----- */
+.presentation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  background: var(--verre);
+  border: 1px solid var(--verre-bordure);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px var(--shadow);
+  padding: 2.5rem;
+  margin-bottom: 4rem;
+  animation: fadeIn 1s ease;
+}
+
+.presentation-text {
+  flex: 1 1 400px;
+}
+
+.presentation-text h1 {
+  font-size: 2.5rem;
+  color: var(--rouge);
+  margin-bottom: 1rem;
+}
+
+.presentation-text p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--gris-foncé);
+}
+
+.presentation-img {
+  flex: 1 1 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.presentation-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px var(--shadow);
+  transition: transform 0.4s ease;
+}
+
+.presentation-img img:hover {
+  transform: scale(1.03);
+}
+
+/* ----- Sections textuelles ----- */
+main > h2 {
+  font-size: 2.2rem;
+}
+
+main > p {
+  background: var(--blanc);
+  border-left: 5px solid var(--rouge);
+  padding: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto 2.5rem auto;
+  border-radius: 6px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  animation: fadeIn 1s ease;
+}
+
+/* ----- Pourquoi Simplon ----- */
+.Pourquoi\ SimplonCode {
+  padding: 4rem 2rem;
+  background: var(--bleu-soft);
+  border-radius: 12px;
+  margin-top: 4rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  animation: fadeIn 1s ease;
+}
+
+.why-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.card {
+  background-color: var(--bleu-marine);
+  color: var(--blanc);
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  width: 250px;
+  text-align: center;
+  font-weight: 600;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background-color: var(--rouge);
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+/* ----- Footer (minimal clean) ----- */
+footer {
+  background-color: var(--bleu-marine);
+  color: var(--blanc);
+  text-align: center;
+  padding: 2rem;
+  margin-top: 5rem;
+  font-size: 0.95rem;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+/* ----- Animations ----- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ----- Responsive ----- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .presentation {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .presentation-text {
+    padding-right: 0;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+}

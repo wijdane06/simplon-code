@@ -1,0 +1,38 @@
+{
+  "formations": [
+    {
+      "id": "1",
+      "titre": "Développement Web",
+      "description": "Apprenez HTML, CSS, JavaScript et les bases du backend.",
+      "duree": "12 semaines",
+      "competences": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "2",
+      "titre": "Data Science",
+      "description": "Analyse et traitement des données avec Python.",
+      "duree": "16 semaines",
+      "competences": [
+        "Python",
+        "Pandas",
+        "Machine Learning"
+      ]
+    },
+    {
+      "id": "8bf3",
+      "titre": "Développement Mobile",
+      "description": "Développez des applications mobiles natives ou hybrides pour iOS et Android.",
+      "duree": "30 semaines",
+      "competences": [
+        "Swift / Kotlin",
+        "React Native",
+        "Gestion des API",
+        "UX mobile"
+      ]
+    }
+  ]
+}

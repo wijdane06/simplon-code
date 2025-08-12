@@ -1,0 +1,11 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDEs / éditeurs
+.vscode/
+.idea/
+node_modules/
